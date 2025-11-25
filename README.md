@@ -13,12 +13,14 @@
 El badge de estado se encuentra en la parte superior de este documento.
 
 ## 4. Evidencia de Tests
-> *Instrucción: Reemplaza esta línea con la captura de pantalla del log de GitHub Actions ("Run Unit Tests") mostrando que pasaron los 5 tests.*
-![Evidencia Tests](ruta/a/tu/imagen_tests.png)
+> *Instrucción:*
+<img width="548" height="186" alt="image" src="https://github.com/user-attachments/assets/8f2bc2d9-f00c-4121-b85b-d1c87a2fb418" />
+<img width="535" height="98" alt="image" src="https://github.com/user-attachments/assets/9deb1857-66da-46ad-981c-e8d1879eec37" />
 
 ## 5. Evidencia de Construcción
-> *Instrucción: Reemplaza esta línea con la captura de pantalla de la sección "Artifacts" donde se vea el archivo .apk listo para descargar.*
-![Evidencia Artifacts](ruta/a/tu/imagen_artifacts.png)
+> *Instrucción:*
+<img width="1552" height="736" alt="image" src="https://github.com/user-attachments/assets/ad8cbb94-6a1e-4fed-8a1f-f0e979bc4168" />
+
 
 ---
 
