@@ -87,7 +87,7 @@ class OfflineService extends ChangeNotifier {
 
   // Estado de conectividad
   ConnectionStatus _connectionStatus = ConnectionStatus.offline;
-  late StreamSubscription<ConnectivityResult> _connectivitySubscription;
+  late StreamSubscription<List<ConnectivityResult>> _connectivitySubscription;
 
   // Base de datos local
   Database? _database;
@@ -181,7 +181,7 @@ class OfflineService extends ChangeNotifier {
   /// Configurar monitoreo de conectividad
   Future<void> _setupConnectivityMonitoring() async {
     _connectivitySubscription = Connectivity().onConnectivityChanged.listen(
-      _onConnectivityChanged,
+      (List<ConnectivityResult> results) => _onConnectivityChanged(results),
     );
   }
 
@@ -192,10 +192,10 @@ class OfflineService extends ChangeNotifier {
   }
 
   /// Manejar cambios de conectividad
-  Future<void> _onConnectivityChanged(ConnectivityResult result) async {
+  Future<void> _onConnectivityChanged(List<ConnectivityResult> results) async {
     final wasOffline = _connectionStatus == ConnectionStatus.offline;
 
-    if (result == ConnectivityResult.none) {
+    if (results.isEmpty || results.contains(ConnectivityResult.none)) {
       _connectionStatus = ConnectionStatus.offline;
       _stopSyncTimer();
       debugPrint('🔴 Conexión perdida - Modo offline activado');

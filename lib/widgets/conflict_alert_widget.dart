@@ -67,7 +67,7 @@ class _ConflictAlertWidgetState extends State<ConflictAlertWidget>
                     borderRadius: BorderRadius.circular(25),
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.red.withOpacity(0.4),
+                        color: Colors.red.withValues(alpha: 0.4),
                         spreadRadius: 2,
                         blurRadius: 8,
                         offset: Offset(0, 3),

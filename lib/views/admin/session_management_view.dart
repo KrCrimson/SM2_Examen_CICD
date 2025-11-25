@@ -410,7 +410,7 @@ class _SessionManagementViewState extends State<SessionManagementView> {
         ),
       ),
     );
-  }
+  } 
 
   Widget _buildStatCard(
     String title,
@@ -421,9 +421,9 @@ class _SessionManagementViewState extends State<SessionManagementView> {
     return Container(
       padding: EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: color.withOpacity(0.1),
+        color: color.withValues(alpha: 0.1),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: color.withOpacity(0.3)),
+        border: Border.all(color: color.withValues(alpha: 0.3)),
       ),
       child: Column(
         children: [

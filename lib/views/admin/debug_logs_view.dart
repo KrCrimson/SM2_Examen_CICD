@@ -128,7 +128,6 @@ class _DebugLogsViewState extends State<DebugLogsView> {
         icon = Icons.check_circle;
         break;
       case LogLevel.info:
-      default:
         iconColor = Colors.blue;
         icon = Icons.info;
         break;

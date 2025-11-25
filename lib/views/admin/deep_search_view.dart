@@ -103,7 +103,7 @@ class DeepSearchView extends StatelessWidget {
             children: [
               Expanded(
                 child: DropdownButtonFormField<String>(
-                  value: viewModel.selectedFacultySiglas,
+                  initialValue: viewModel.selectedFacultySiglas,
                   isExpanded: true,
                   decoration: const InputDecoration(
                     labelText: 'Facultad',
@@ -126,7 +126,7 @@ class DeepSearchView extends StatelessWidget {
               const SizedBox(width: 12),
               Expanded(
                 child: DropdownButtonFormField<String>(
-                  value: viewModel.selectedSchoolSiglas,
+                  initialValue: viewModel.selectedSchoolSiglas,
                   isExpanded: true,
                   decoration: const InputDecoration(
                     labelText: 'Escuela',
@@ -207,7 +207,7 @@ class DeepSearchView extends StatelessWidget {
       margin: const EdgeInsets.symmetric(vertical: 4, horizontal: 8),
       child: ListTile(
         leading: CircleAvatar(
-          backgroundColor: iconColor.withOpacity(0.1),
+          backgroundColor: iconColor.withValues(alpha: 0.1),
           child: Icon(icon, color: iconColor),
         ),
         title: Text(

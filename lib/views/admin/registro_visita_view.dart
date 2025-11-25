@@ -154,7 +154,7 @@ class RegistroVisitaView extends StatelessWidget {
                           ),
                           const SizedBox(height: 16),
                           DropdownButtonFormField<String>(
-                            value: viewModel.selectedRazon,
+                            initialValue: viewModel.selectedRazon,
                             decoration: InputDecoration(
                               labelText: 'Motivo de Visita',
                               border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),

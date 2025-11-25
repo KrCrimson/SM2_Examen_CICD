@@ -4,7 +4,6 @@ import '../../models/presencia_model.dart';
 import '../../models/decision_manual_model.dart';
 import '../../services/autorizacion_service.dart';
 import 'deep_search_view.dart';
-import 'registro_visita_view.dart';
 
 
 class PresenciaDashboardView extends StatefulWidget {
@@ -547,9 +546,9 @@ class _PresenciaDashboardViewState extends State<PresenciaDashboardView>
                 Container(
                   padding: EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                   decoration: BoxDecoration(
-                    color: iconColor.withOpacity(0.1),
+                    color: iconColor.withValues(alpha: 0.1),
                     borderRadius: BorderRadius.circular(4),
-                    border: Border.all(color: iconColor.withOpacity(0.3)),
+                    border: Border.all(color: iconColor.withValues(alpha: 0.3)),
                   ),
                   child: Text(
                     decision.tipoAcceso.toUpperCase(),

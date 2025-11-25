@@ -69,7 +69,7 @@ class _UserManagementViewState extends State<UserManagementView> {
                   color: Colors.white,
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.grey.withOpacity(0.1),
+                      color: Colors.grey.withValues(alpha: 0.1),
                       spreadRadius: 1,
                       blurRadius: 4,
                       offset: Offset(0, 2),
@@ -325,7 +325,7 @@ class _UserManagementViewState extends State<UserManagementView> {
                         SizedBox(width: 8),
                         Switch(
                           value: usuario.isActive,
-                          activeColor: Colors.green,
+                          activeThumbColor: Colors.green,
                           onChanged: adminViewModel.isLoading
                               ? null
                               : (bool value) async {
@@ -580,7 +580,7 @@ class _CreateUserDialogState extends State<CreateUserDialog> {
 
                 // Selector de rango
                 DropdownButtonFormField<String>(
-                  value: _selectedRango,
+                  initialValue: _selectedRango,
                   decoration: InputDecoration(
                     labelText: 'Rango',
                     border: OutlineInputBorder(
@@ -860,7 +860,7 @@ class _EditUserDialogState extends State<EditUserDialog> {
                 ),
                 SizedBox(height: 16),
                 DropdownButtonFormField<String>(
-                  value: _selectedRango,
+                  initialValue: _selectedRango,
                   decoration: InputDecoration(
                     labelText: 'Rango',
                     border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),

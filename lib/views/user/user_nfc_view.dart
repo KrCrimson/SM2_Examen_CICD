@@ -138,60 +138,6 @@ class _UserNfcViewState extends State<UserNfcView> with WidgetsBindingObserver {
     }
   }
 
-  void _mostrarDialogoDenegar(BuildContext context, NfcViewModel nfcViewModel) {
-    final razones = [
-      'Estado de ebriedad',
-      'Otro',
-      'Comportamiento agresivo',
-      'Documento de identidad inválido',
-      'Suspensión académica vigente',
-      'Falta de uniforme/vestimenta inadecuada',
-      'Portar objetos prohibidos',
-      'Intento de suplantación de identidad',
-      'Deuda administrativa pendiente',
-      'Ingreso fuera de horario permitido',
-      'Acompañante no autorizado',
-      'Negativa a revisión de seguridad',
-    ];
-
-    showDialog(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Row(
-          children: [
-            Icon(Icons.warning_amber_rounded, color: Colors.red),
-            SizedBox(width: 8),
-            Text('Denegar Acceso'),
-          ],
-        ),
-        content: Container(
-          width: double.maxFinite,
-          child: ListView.separated(
-            shrinkWrap: true,
-            itemCount: razones.length,
-            separatorBuilder: (context, index) => Divider(),
-            itemBuilder: (context, index) {
-              final razon = razones[index];
-              return ListTile(
-                title: Text(razon),
-                leading: Icon(Icons.block, color: Colors.red[300]),
-                onTap: () {
-                  Navigator.pop(context);
-                  _procesarDenegacion(nfcViewModel, razon);
-                },
-              );
-            },
-          ),
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context),
-            child: Text('Cancelar'),
-          ),
-        ],
-      ),
-    );
-  }
 
   void _handleLogout() {
     showDialog(
@@ -633,7 +579,7 @@ class _UserNfcViewState extends State<UserNfcView> with WidgetsBindingObserver {
         border: Border.all(color: borderColor, width: 2),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.1),
+            color: Colors.black.withValues(alpha: 0.1),
             spreadRadius: 1,
             blurRadius: 4,
             offset: Offset(0, 2),

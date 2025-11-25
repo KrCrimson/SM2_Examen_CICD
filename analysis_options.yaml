@@ -14,5 +14,4 @@ linter:
     unnecessary_to_list_in_spreads: false
     curly_braces_in_flow_control_structures: false
     use_rethrow_when_possible: false
-    unreachable_switch_default: false
     depend_on_referenced_packages: false
