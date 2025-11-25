@@ -22,38 +22,19 @@ El badge de estado se encuentra en la parte superior de este documento.
 
 ---
 
-# 📱 Acees Group - Sistema de Control de Acceso NFC
+# 📱 Access Group - Sistema de Control de Acceso NFC
 
 Sistema completo de control de acceso con tecnología NFC desarrollado en Flutter con arquitectura MVVM.
 
 ## 🏗️ Arquitectura del Proyecto
 
 ```
-📁 Acees_Group/
+📁 Access_Group/
 ├── 📱 lib/                     # App Flutter (Frontend)
 ├── 🌐 backend/                 # API REST (Node.js + Express)
 ├── ⚙️ railway.toml            # Configuración Railway
 ├── 🚀 start-backend.sh        # Script de desarrollo
 └── 📚 RAILWAY_DEPLOY.md       # Guía de despliegue
-```
-
-## 🚀 Despliegue
-
-### 🌐 Producción (Railway)
-- **URL**: https://acees-group-backend-production.up.railway.app
-- **Documentación**: Ver [RAILWAY_DEPLOY.md](RAILWAY_DEPLOY.md)
-
-### 💻 Desarrollo Local
-```bash
-# Clonar repositorio
-git clone https://github.com/KrCrimson/Acees_Group.git
-cd Acees_Group
-
-# Iniciar backend
-./start-backend.sh
-
-# Iniciar app Flutter (en otra terminal)
-flutter run
 ```
 
 ## 📋 Características
